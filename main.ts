@@ -15,8 +15,6 @@
 // 1%-of-real-reserve order cap, so orders are not size-rejected.
 import { runBot } from './vendor/makefun-bot.ts';
 
-const SOL = 1_000_000_000n;
-
 interface Tier {
   ageLo: number; ageHi: number; realMin: number;
   multLo: number; multHi: number; uniq: number;
@@ -37,7 +35,7 @@ const FLOW_DEATH_SEC = 240;    // no buy for 4 minutes after 5 held = exit
 const BUY_SLIPPAGE_BPS = 400;  // reject if price ran >4% during latency
 const SELL_SLIPPAGE_BPS = 2000;
 const MAX_POSITIONS = 4;
-const PACE_PER_HOUR = 5.2;
+const PACE_PER_HOUR = 4.2;
 
 interface Coin {
   birthT: number; birthPrice: number; peak: number; lastPrice: number;
