@@ -21,9 +21,9 @@ interface Tier {
   flowMin: number; flowShare: number; sizeSol: number; peakFrac: number;
 }
 const TIERS: Tier[] = [
-  { ageLo: 180, ageHi: 7200, realMin: 8, multLo: 2, multHi: 12, uniq: 10, flowMin: 4, flowShare: 0.65, sizeSol: 0.04, peakFrac: 0.7 },
-  { ageLo: 120, ageHi: 10800, realMin: 5, multLo: 1.5, multHi: 15, uniq: 6, flowMin: 2.5, flowShare: 0.6, sizeSol: 0.028, peakFrac: 0.6 },
-  { ageLo: 60, ageHi: 14400, realMin: 3, multLo: 1.2, multHi: 20, uniq: 4, flowMin: 1.5, flowShare: 0.55, sizeSol: 0.015, peakFrac: 0.5 },
+  { ageLo: 180, ageHi: 7200, realMin: 8, multLo: 2, multHi: 12, uniq: 10, flowMin: 4, flowShare: 0.65, sizeSol: 0.04, peakFrac: 0.8 },
+  { ageLo: 120, ageHi: 10800, realMin: 5, multLo: 1.5, multHi: 15, uniq: 6, flowMin: 2.5, flowShare: 0.6, sizeSol: 0.028, peakFrac: 0.7 },
+  { ageLo: 60, ageHi: 14400, realMin: 3, multLo: 1.2, multHi: 20, uniq: 4, flowMin: 1.5, flowShare: 0.55, sizeSol: 0.015, peakFrac: 0.6 },
 ];
 
 const TAKE_PROFIT = 1.25;      // exit at +25% vs entry price
@@ -32,7 +32,7 @@ const TRAIL_ARM = 1.18;        // trailing stop arms at +18%
 const TRAIL_DROP = 0.85;       // ...and exits 15% below the peak
 const TIME_STOP_SEC = 1200;    // 20 minutes maximum hold
 const FLOW_DEATH_SEC = 240;    // no buy for 4 minutes after 5 held = exit
-const BUY_SLIPPAGE_BPS = 400;  // reject if price ran >4% during latency
+const BUY_SLIPPAGE_BPS = 250;  // reject if price ran >4% during latency
 const SELL_SLIPPAGE_BPS = 2000;
 const MAX_POSITIONS = 4;
 const PACE_PER_HOUR = 4.2;
